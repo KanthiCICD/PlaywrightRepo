@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "playwright-bdd": "^9.2.1"
+  },
+  "scripts": {
+    "tests": "cucumber-js --config cucumber.json",
+    "test:bdd": "cucumber-js"
+  }
+}
