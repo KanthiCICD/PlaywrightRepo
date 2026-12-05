@@ -114,13 +114,57 @@ test('PUTTest', async () => {
 
   // 4. DELETE Request (Remove a resource)
 //   test('DELETE - Remove a post', async () => {
-//     const response = await request.delete(`${BASE_URL}/posts/1`);
-
+//     const apiContext = await apiRequest.newContext({
+//       ignoreHTTPSErrors: true
+//     });
+    
+// const response = await apiContext.delete(`${BASE_URL}/posts/1`, {
 //     // Assertions
 //     expect(response.status()).toBe(200); // jsonplaceholder returns 200, some APIs return 204
     
 //     const responseBody = await response.json();
 //     console.log('DELETE Response (Empty Object expected):', responseBody);
 //   });
+test('DELETETest', async () => {
+    const apiContext = await apiRequest.newContext({
+      ignoreHTTPSErrors: true
+    });
+    const response = await apiContext.post(`${BASE_URL}/pet`, {
+      data: {
+        id: 1,
+        category: {
+          id: 1,
+          name: "string"
+        },
+        name: "cat",
+        photoUrls: [
+          "string"
+        ],
+        tags: [
+          {
+            id: 0,
+            name: "string"
+          }
+        ],
+        status: "available"
+      },
+      headers: {
+        'Content-Type': 'application/json'
+      }
+    });
+    const resp=await response.json();
+    console.log('POST Response:', resp);
 
+    const responseD = await apiContext.delete(`${BASE_URL}/pet/1`, {
+      headers: {
+        'Content-Type': 'application/json'
+      }
+    });
+
+    // Assertions
+    //expect(response.status()).toBe(200); // jsonplaceholder returns 200, some APIs return 204
+
+    const responseBody = await responseD.json(); // was: await response.json()
+    console.log('DELETE Response (Empty Object expected):', responseBody);
+});
 
