@@ -1,11 +1,13 @@
 {
   "dependencies": {
+    "csv-parse": "^7.0.3",
     "playwright": "^1.65.1"
   },
   "devDependencies": {
     "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0",
     "playwright-bdd": "^9.2.1"
   },
   "scripts": {
