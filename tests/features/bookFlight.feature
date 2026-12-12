@@ -1,5 +1,14 @@
 Feature: Book a Flight in BlazeDemo
 
+Scenario Outline: Flight Booking Test
+Given I am on BlazeDemo
+When I select the From State "<fromState>"
+And I select the To State "<toState>"
+Example:
+| fromState | toState |
+| Boston    | New York |    
+|London     | Paris    |
+
 Scenario: Flight Booking Test
 Given I am on BlazeDemo
 When I select the From State

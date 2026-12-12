@@ -21,7 +21,7 @@ for (const [index, data] of records.entries()) {
     await page.getByRole('textbox', { name: 'Full Name' }).fill(data['Full Name']);
     await page.locator('input[id="userEmail"]').fill(data['Email']);
     await page.getByPlaceholder('Current Address').fill(data['Current Address']);
-    await page.locator('textarea[id="permanentAddress"]').fill(data['Permanent Address']);
+    //await page.locator('textarea[id="permanentAddress"]').fill(data['Permanent Address']);
 
     await page.getByRole('button', { name: 'Submit' }).click();
   });

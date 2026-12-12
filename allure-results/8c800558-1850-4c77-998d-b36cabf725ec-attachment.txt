@@ -1,0 +1,3 @@
+Authtoken is 644d229b76ba93c
+Booking id is 209
+Updated booking response is {"firstname":"Lilly","lastname":"Rose","totalprice":500,"depositpaid":true,"bookingdates":{"checkin":"2026-03-01","checkout":"2026-04-02"},"additionalneeds":"Lunch"}
